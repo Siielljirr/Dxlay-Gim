@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 48" role="img" aria-label="Dxlay Gim">
+  <polygon points="24,3 42,13.500 42,34.500 24,45 6,34.500 6,13.500" fill="#0C4A6E" stroke="#38BDF8" stroke-width="3" stroke-linejoin="round"/>
+  <line x1="16.500" y1="16" x2="31.500" y2="30" stroke="#38BDF8" stroke-width="4.500" stroke-linecap="round"/>
+  <line x1="31.500" y1="16" x2="16.500" y2="30" stroke="#0EA5E9" stroke-width="4.500" stroke-linecap="round"/>
+  <text x="54" y="32" font-family="'Segoe UI', Arial, sans-serif" font-size="24" font-weight="800" letter-spacing="2"><tspan fill="#38BDF8">DXLAY</tspan><tspan fill="#0EA5E9"> GIM</tspan></text>
+</svg>
